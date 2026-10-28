@@ -19,8 +19,9 @@ for (const asset of assets) {
   }
   await sharp(asset.source).webp({ quality: 84, effort: 5 }).toFile(output);
 }
+await fs.mkdir('resources/photos', { recursive: true });
 await fs.writeFile(
-  path.join(destination, 'PROMPTS.json'),
+  'resources/photos/PROMPTS.json',
   JSON.stringify(
     {
       generator: 'Built-in ImageGen',

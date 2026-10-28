@@ -1,0 +1,1220 @@
+[
+  {
+    "local": "/assets/accessories-1.svg",
+    "key": "fashion-store/assets/accessories-1.svg",
+    "bytes": 1265,
+    "sha256": "130507f1a0b8475eea57172c8156889c7c6e68199457ac8a24ad85a3088fa535"
+  },
+  {
+    "local": "/apple-touch-icon.png",
+    "key": "fashion-store/apple-touch-icon.png",
+    "bytes": 2839,
+    "sha256": "5dab388d5146e9593bcf0d63b5ca171bdd17d3f0995519b77f13e89927b0d118"
+  },
+  {
+    "local": "/assets/accessories-2.svg",
+    "key": "fashion-store/assets/accessories-2.svg",
+    "bytes": 1265,
+    "sha256": "9c24b9c1a584bcc18e4280eb316aca04839f103a19f1f04b726fcac423aeeb4c"
+  },
+  {
+    "local": "/assets/accessories-0.svg",
+    "key": "fashion-store/assets/accessories-0.svg",
+    "bytes": 1265,
+    "sha256": "c106604f08c32bc38a1dd3cdc26f5980d95fe142ee115816c42fb0a259292b55"
+  },
+  {
+    "local": "/assets/campaign.svg",
+    "key": "fashion-store/assets/campaign.svg",
+    "bytes": 1180,
+    "sha256": "1eee88ef625c0a5140794e3bc3adcab77f098a3c9f23bce1390117ea3807b38a"
+  },
+  {
+    "local": "/assets/jackets-0.svg",
+    "key": "fashion-store/assets/jackets-0.svg",
+    "bytes": 1234,
+    "sha256": "ee56b2c1de02452843c8c345ef6d78330d6ac29e99fc56e0f5a512040feb555f"
+  },
+  {
+    "local": "/assets/jackets-2.svg",
+    "key": "fashion-store/assets/jackets-2.svg",
+    "bytes": 1234,
+    "sha256": "8b0f98c49c6d21a5b6d63edb7ac2f32388a289feb5f31cb1d8c3079e1646c1d2"
+  },
+  {
+    "local": "/assets/knitwear-0.svg",
+    "key": "fashion-store/assets/knitwear-0.svg",
+    "bytes": 1233,
+    "sha256": "31f6d15d0b7c5a7edcc2324eea5176af04564c21b46968f38483450937e47c0d"
+  },
+  {
+    "local": "/assets/knitwear-1.svg",
+    "key": "fashion-store/assets/knitwear-1.svg",
+    "bytes": 1233,
+    "sha256": "5e309b7720b49c65a65e950f2f0d0bad33e9fe5666a2722f768adf30bc09ede6"
+  },
+  {
+    "local": "/assets/jackets-1.svg",
+    "key": "fashion-store/assets/jackets-1.svg",
+    "bytes": 1234,
+    "sha256": "cc763e2c2cad7e8b636730c20c01d0604c521a5881ff1f7aa5a3b94b83bb7255"
+  },
+  {
+    "local": "/assets/knitwear-2.svg",
+    "key": "fashion-store/assets/knitwear-2.svg",
+    "bytes": 1233,
+    "sha256": "2a24fc800db586979b3eaa31526d0a4deee8c78e7e04708d29ba31783609104a"
+  },
+  {
+    "local": "/assets/photos/campaign-hero-wide.webp",
+    "key": "fashion-store/assets/photos/campaign-hero-wide.webp",
+    "bytes": 150790,
+    "sha256": "9531e2e1405775b1d5c443380bdc0e7fbc8de3329edf3277a6965540f9d332df",
+    "width": 1983,
+    "height": 793
+  },
+  {
+    "local": "/assets/photos/campaign-hero.webp",
+    "key": "fashion-store/assets/photos/campaign-hero.webp",
+    "bytes": 129638,
+    "sha256": "e51d396cd3d3646401eb25d922de43cf6f4a0ba1d41c76816154c2dc9914bd42",
+    "width": 1586,
+    "height": 992
+  },
+  {
+    "local": "/assets/photos/collection-city.webp",
+    "key": "fashion-store/assets/photos/collection-city.webp",
+    "bytes": 163806,
+    "sha256": "55e787355f42672d018a469294c6ac7c44629d9433dce0b49d29dc8c25cc6328",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "local": "/assets/photos/about-atelier.webp",
+    "key": "fashion-store/assets/photos/about-atelier.webp",
+    "bytes": 159476,
+    "sha256": "de91d601369fe411f644679019e7827a0736a4271076cd52389a7922cfa13c26",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "local": "/assets/photos/collection-everyday.webp",
+    "key": "fashion-store/assets/photos/collection-everyday.webp",
+    "bytes": 185198,
+    "sha256": "e93059359bb19eedc0c8d6f99372091396479ce3173ac5b246a69947d88befc6",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "local": "/assets/photos/collection-studio.webp",
+    "key": "fashion-store/assets/photos/collection-studio.webp",
+    "bytes": 155148,
+    "sha256": "fddd65100b1f800960085d00dd7877d1f699a9cdd04b97017f95e710003effac",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "local": "/assets/photos/collection-weekend.webp",
+    "key": "fashion-store/assets/photos/collection-weekend.webp",
+    "bytes": 171806,
+    "sha256": "557d4c23c028aee987ac73ccf61460f890775704582e63245735912227e59b08",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "local": "/assets/photos/p-001-ink.webp",
+    "key": "fashion-store/assets/photos/p-001-ink.webp",
+    "bytes": 69204,
+    "sha256": "c3ee2d2ab776978b56501f6b9a4204aa5f5020dad6dce8942fd22508782345f6",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-002-ink.webp",
+    "key": "fashion-store/assets/photos/p-002-ink.webp",
+    "bytes": 93698,
+    "sha256": "01af3515934e9178a2dc07d8a8338166df0b709c8ec00914e28f4ed6a5dd9ba8",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-001-olive.webp",
+    "key": "fashion-store/assets/photos/p-001-olive.webp",
+    "bytes": 88270,
+    "sha256": "1274f00ac5a4f916c02b81b2fae20742d781e31d0743930b6c76e713a77a28eb",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-002-olive.webp",
+    "key": "fashion-store/assets/photos/p-002-olive.webp",
+    "bytes": 77530,
+    "sha256": "b76a3249f4c6f8295f1427221dd344e7d8a5686389e0843578fe62f481b193a9",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-001-sand.webp",
+    "key": "fashion-store/assets/photos/p-001-sand.webp",
+    "bytes": 72752,
+    "sha256": "9a64f78284da5ff80f9d3a26fdb0d981328a7f08b8ae5b1813e30a4cfa69037a",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-002-sand.webp",
+    "key": "fashion-store/assets/photos/p-002-sand.webp",
+    "bytes": 73088,
+    "sha256": "8063942894c2ad1717ff9a8b38b02d86a05e56fe69a614fe585916abd6198aec",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-003-olive.webp",
+    "key": "fashion-store/assets/photos/p-003-olive.webp",
+    "bytes": 144540,
+    "sha256": "b2ea301f6fad4ca684713f9e84fcb5583130e9a4a567c685dd0a58cf00d6405e",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-003-ink.webp",
+    "key": "fashion-store/assets/photos/p-003-ink.webp",
+    "bytes": 106424,
+    "sha256": "ea3fed090cb6cb9d2e9898407315556db8c7bbb5f20297136e973f8267249f85",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-004-ink.webp",
+    "key": "fashion-store/assets/photos/p-004-ink.webp",
+    "bytes": 67170,
+    "sha256": "13a1f3ba17bdcf4d8c470339e1759d835add29a15c455e9a3a3b33506f0f4e53",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-004-olive.webp",
+    "key": "fashion-store/assets/photos/p-004-olive.webp",
+    "bytes": 92970,
+    "sha256": "1c148b9990256c1f9ea2c5f998239b0aa9fbbca1ab575c47f4219eb40a66eeb0",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-005-ink.webp",
+    "key": "fashion-store/assets/photos/p-005-ink.webp",
+    "bytes": 81668,
+    "sha256": "93c8c85ba1a0af2a7eea15e865769f7d16c3d07417abb1f8c5aeaa31fead1dca",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-003-sand.webp",
+    "key": "fashion-store/assets/photos/p-003-sand.webp",
+    "bytes": 146160,
+    "sha256": "ec0aba0263e960233c54cf512bc1483dd6d9f5fb9a393ad4155e81e261dbbbfb",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-004-sand.webp",
+    "key": "fashion-store/assets/photos/p-004-sand.webp",
+    "bytes": 97044,
+    "sha256": "375a631a1f20b6360e5d33737cd8c28637298efe73ce063344e094769e0e95f4",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-005-olive.webp",
+    "key": "fashion-store/assets/photos/p-005-olive.webp",
+    "bytes": 102796,
+    "sha256": "74b1d0dbabba2614f40281c864bcf03530298feceff6bcbe27f93c5ab967d9a5",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-006-ink.webp",
+    "key": "fashion-store/assets/photos/p-006-ink.webp",
+    "bytes": 85408,
+    "sha256": "bf3c3223b8c3918758676272f387c1eeb3b0f1c573b8c2af692dc35e55be257f",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-005-sand.webp",
+    "key": "fashion-store/assets/photos/p-005-sand.webp",
+    "bytes": 76320,
+    "sha256": "a73d73556b12ee909431703dea0a74be2fec56f072ab202136fbe56a3d0754c6",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-006-olive.webp",
+    "key": "fashion-store/assets/photos/p-006-olive.webp",
+    "bytes": 114362,
+    "sha256": "9bfd7c975ab92e4350b9185e00ef3c394dcca97f36a703cd224644ea7bc808c9",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-006-sand.webp",
+    "key": "fashion-store/assets/photos/p-006-sand.webp",
+    "bytes": 57330,
+    "sha256": "b00125aa18aa7364915a04bae8e7889a526703b964ea2122364a4f87c9a496ee",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-007-ink.webp",
+    "key": "fashion-store/assets/photos/p-007-ink.webp",
+    "bytes": 153650,
+    "sha256": "19dd0400d08fe6e8642940987c4e66072a90b6d497e29696ab34457455e3433f",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-007-olive.webp",
+    "key": "fashion-store/assets/photos/p-007-olive.webp",
+    "bytes": 137038,
+    "sha256": "87b747f2fe95a79a3e030f72fe48d2ca937d6b62c5e2b8d7a4f3895bd7c70f4b",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-007-sand.webp",
+    "key": "fashion-store/assets/photos/p-007-sand.webp",
+    "bytes": 99314,
+    "sha256": "f4737c77a906a6b790aa52e0593cb9b0291701e8ad20f5b01282f0b3e2c52781",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-008-ink.webp",
+    "key": "fashion-store/assets/photos/p-008-ink.webp",
+    "bytes": 63488,
+    "sha256": "d3141371b833bf460e9ca725b738fd127c41ca76813dc7e2a9e805067a1a0b88",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-008-olive.webp",
+    "key": "fashion-store/assets/photos/p-008-olive.webp",
+    "bytes": 69958,
+    "sha256": "d7f29312caa7b8aec50a9d606ba4e23f542baafcfcaf0de2692a396b85cec396",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-009-olive.webp",
+    "key": "fashion-store/assets/photos/p-009-olive.webp",
+    "bytes": 102574,
+    "sha256": "e58884412818008025ef2437444ef440b22b6c02416dd53da740d5ad741233af",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-008-sand.webp",
+    "key": "fashion-store/assets/photos/p-008-sand.webp",
+    "bytes": 68938,
+    "sha256": "378baad823d0c3e68ddc04f646ead6bcca2908d8b6492d5dd81c39b57ea118dc",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-009-ink.webp",
+    "key": "fashion-store/assets/photos/p-009-ink.webp",
+    "bytes": 79094,
+    "sha256": "2cae84673265c8d51cb49678964698e1db6201790ec058ee47afe5227085d580",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-009-sand.webp",
+    "key": "fashion-store/assets/photos/p-009-sand.webp",
+    "bytes": 73290,
+    "sha256": "ebbe89f0380628709bf845a9a8d27640a38472d2ca7df2cbc17b937bd7900aca",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-010-ink.webp",
+    "key": "fashion-store/assets/photos/p-010-ink.webp",
+    "bytes": 102320,
+    "sha256": "af4b01d6314cfffa4e5a8d8a1b375ddc0db3cdd9d9c7b77f423c69002ed138ca",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-010-olive.webp",
+    "key": "fashion-store/assets/photos/p-010-olive.webp",
+    "bytes": 132834,
+    "sha256": "c355f42f8fce8207929b97d7f26f4eb2971bbdb6a8f1b3d79c09844fd5338655",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-010-sand.webp",
+    "key": "fashion-store/assets/photos/p-010-sand.webp",
+    "bytes": 128248,
+    "sha256": "c5141bd9534b71779ee76546bae8bb573d21ea49d1d4d7d0edb61f9bf0d61ba9",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-011-ink.webp",
+    "key": "fashion-store/assets/photos/p-011-ink.webp",
+    "bytes": 147730,
+    "sha256": "22dc72fc92beb5d5a8b64c19b0cb0922177fe280b91e3c1d2b763e69745b8d27",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-012-ink.webp",
+    "key": "fashion-store/assets/photos/p-012-ink.webp",
+    "bytes": 43256,
+    "sha256": "72eaaec72d2ce2f705579cf2de19eedbcc3cbbdfc309f100dfdb17fd280af0ab",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-011-olive.webp",
+    "key": "fashion-store/assets/photos/p-011-olive.webp",
+    "bytes": 177210,
+    "sha256": "a91276ea23d02e31beac1c37f17279e58ad31d11502e93646b847bb8d5b127a3",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-011-sand.webp",
+    "key": "fashion-store/assets/photos/p-011-sand.webp",
+    "bytes": 201224,
+    "sha256": "1b1a755f66e4c517f1b4645aaeff7d09ede5b67d7d1c69c3c6786668be54af3a",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-012-olive.webp",
+    "key": "fashion-store/assets/photos/p-012-olive.webp",
+    "bytes": 75070,
+    "sha256": "bdab4da081efa65441606dbcefe8ff4fcd68e8bc404bd90efb5c7004e8f8f966",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-012-sand.webp",
+    "key": "fashion-store/assets/photos/p-012-sand.webp",
+    "bytes": 49908,
+    "sha256": "0bf5dbb008175e2728158c1f357fa22e9265fcb1f07478cebc6febba1e274bbb",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-013-ink.webp",
+    "key": "fashion-store/assets/photos/p-013-ink.webp",
+    "bytes": 108074,
+    "sha256": "a116ad7c4a9bc4d42c99402eb08f24bc089f21b61d0a8dc3768b9f38b9f34617",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-013-olive.webp",
+    "key": "fashion-store/assets/photos/p-013-olive.webp",
+    "bytes": 117614,
+    "sha256": "dfa8c17fd2ff6cd34f8508e9ffcf8339acb0fe46a7316573ae658bd46c4c24f0",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-014-ink.webp",
+    "key": "fashion-store/assets/photos/p-014-ink.webp",
+    "bytes": 83016,
+    "sha256": "135e71b0493fea575ea0c2bf046fbfe672e39f23ee8a1f76ef9e991a8f5d355a",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-014-sand.webp",
+    "key": "fashion-store/assets/photos/p-014-sand.webp",
+    "bytes": 92380,
+    "sha256": "616474cc17a4bdc7a1b0005aeb97da007835ad738b50a3d425a031106262433c",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-014-olive.webp",
+    "key": "fashion-store/assets/photos/p-014-olive.webp",
+    "bytes": 137634,
+    "sha256": "d9b1071024d662acfddb7d6b585bc939caae69a93cd9f767de29abd052aa941a",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-013-sand.webp",
+    "key": "fashion-store/assets/photos/p-013-sand.webp",
+    "bytes": 110718,
+    "sha256": "62a49dd8f914211a8b8a575f4cc743eb887e0f1cc8986d3c41eac172ed68cfa6",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-015-ink.webp",
+    "key": "fashion-store/assets/photos/p-015-ink.webp",
+    "bytes": 71862,
+    "sha256": "d5fd3e3d0bd449bffd9822619b99f66249580c582f8e17a376d98ca8b54b3b26",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-015-olive.webp",
+    "key": "fashion-store/assets/photos/p-015-olive.webp",
+    "bytes": 126362,
+    "sha256": "18f0dd6779f4ea76fa47a5dc8d3d00d19f83a4d04f801ef04271272bc5776cb1",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-015-sand.webp",
+    "key": "fashion-store/assets/photos/p-015-sand.webp",
+    "bytes": 61550,
+    "sha256": "97703ddb187374c0be56a69684617e9aed0c30a728115a79e03963f62094a4a7",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-016-ink.webp",
+    "key": "fashion-store/assets/photos/p-016-ink.webp",
+    "bytes": 77310,
+    "sha256": "948a7e7447e776dc04be3cb7e9952513982a6663078f5a224a83f3391c3e1345",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-016-olive.webp",
+    "key": "fashion-store/assets/photos/p-016-olive.webp",
+    "bytes": 106670,
+    "sha256": "a9c1e1dee92a7ff68ffccdf6586b9719a04db3c9622b5f66b6e9cf4f072b3a5c",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-017-ink.webp",
+    "key": "fashion-store/assets/photos/p-017-ink.webp",
+    "bytes": 163164,
+    "sha256": "0bf7c5846f09d802767f0ed4b140e0d4c4904d1c567c0ca5d1bcd63cd9ac3247",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-016-sand.webp",
+    "key": "fashion-store/assets/photos/p-016-sand.webp",
+    "bytes": 75534,
+    "sha256": "d6e31de9d88b6d8e3d7d695e5fa22105e1b5d9509113d850ef4702cd6a220f1d",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-017-olive.webp",
+    "key": "fashion-store/assets/photos/p-017-olive.webp",
+    "bytes": 288142,
+    "sha256": "ef98b1ec3bc6fe6231f21a2d9bf2e0ccef55ab3891c9f82a7577111b316ad3de",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-017-sand.webp",
+    "key": "fashion-store/assets/photos/p-017-sand.webp",
+    "bytes": 211788,
+    "sha256": "e420a1fd8bc353b5cce5f8bd364d3a24bafe544addeb20b49507adfe48930a8d",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-018-ink.webp",
+    "key": "fashion-store/assets/photos/p-018-ink.webp",
+    "bytes": 234470,
+    "sha256": "eb7c854493450d84bced5bbfda5a7280ac7967001d50c93219e05da15f36907a",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-018-olive.webp",
+    "key": "fashion-store/assets/photos/p-018-olive.webp",
+    "bytes": 246366,
+    "sha256": "f107f42c5eacd90521d2880cda17d02301414dd30c9b33484fedbb032fcb7bc4",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-018-sand.webp",
+    "key": "fashion-store/assets/photos/p-018-sand.webp",
+    "bytes": 255646,
+    "sha256": "5201f05d879d1911f5412cdb50100e05e4ba7227a24a9347497b9427906b036c",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-019-ink.webp",
+    "key": "fashion-store/assets/photos/p-019-ink.webp",
+    "bytes": 180886,
+    "sha256": "f5a92dc633ea80ce7f096c5a47d7aaa7075f8d07d47121cc79e186b9e7f70290",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-019-sand.webp",
+    "key": "fashion-store/assets/photos/p-019-sand.webp",
+    "bytes": 293462,
+    "sha256": "fea157f701bc7e26bff23c12c6441c3f0cd6c0895ec815ef488124dd59c86a83",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-019-olive.webp",
+    "key": "fashion-store/assets/photos/p-019-olive.webp",
+    "bytes": 255244,
+    "sha256": "58641d53ecd1dbe12a73a9eaea7d167c8d93ebba1790c04c2eb51fbc1bfcc3b1",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-020-olive.webp",
+    "key": "fashion-store/assets/photos/p-020-olive.webp",
+    "bytes": 245734,
+    "sha256": "3f36eb3249f73d3b385fb1cb0d8eabb04558cdf4baebe3a7562fed5b632a99d9",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-020-sand.webp",
+    "key": "fashion-store/assets/photos/p-020-sand.webp",
+    "bytes": 190262,
+    "sha256": "3755c4c1da981978df9471cd4b016fbd9a6ceebf01f35e09e3be48ecd4aefea2",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-020-ink.webp",
+    "key": "fashion-store/assets/photos/p-020-ink.webp",
+    "bytes": 192746,
+    "sha256": "069487f462d8f178c15fdf7a0978ab4fda63f1712dc12cd79b99f2340454eaac",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-021-ink.webp",
+    "key": "fashion-store/assets/photos/p-021-ink.webp",
+    "bytes": 217264,
+    "sha256": "a491f74699b8d0c8dcdcc9c0d0f1424648ec0f25894af08dc54b14f9157dabee",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-021-olive.webp",
+    "key": "fashion-store/assets/photos/p-021-olive.webp",
+    "bytes": 275424,
+    "sha256": "2694223b4ac2ce1d870145dc266b5c976bc26abef85563349c26a10aa42870d6",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-021-sand.webp",
+    "key": "fashion-store/assets/photos/p-021-sand.webp",
+    "bytes": 270312,
+    "sha256": "54f564e88da51af61ee4ba69edb39baa1759037508e146387a1dee00b8ef61af",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-022-ink.webp",
+    "key": "fashion-store/assets/photos/p-022-ink.webp",
+    "bytes": 193892,
+    "sha256": "e2e5e479ddeebc152217727b0ff7d00b61614b07d5e39869e00dc44c5dd1fcc2",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-022-sand.webp",
+    "key": "fashion-store/assets/photos/p-022-sand.webp",
+    "bytes": 183038,
+    "sha256": "67caa20273e5cc065cda6d5e66684b584b5c94243134db2cb5ce56e0b0c0cdcb",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-022-olive.webp",
+    "key": "fashion-store/assets/photos/p-022-olive.webp",
+    "bytes": 289336,
+    "sha256": "89af390db7fffa5c9d1b7491ca868347f5f46af47fadd5e5e94f6e943b60ce20",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-023-olive.webp",
+    "key": "fashion-store/assets/photos/p-023-olive.webp",
+    "bytes": 225426,
+    "sha256": "44ad93c0b08cbbcc5ce6cfd096dbf56e85ea6151f5a9627331764e56eb5356de",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-023-ink.webp",
+    "key": "fashion-store/assets/photos/p-023-ink.webp",
+    "bytes": 157174,
+    "sha256": "2b070784682978cb7eef1a0e9f80340d32bafc85c1c577c95e918293ab68a4dd",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-023-sand.webp",
+    "key": "fashion-store/assets/photos/p-023-sand.webp",
+    "bytes": 197444,
+    "sha256": "49ee9e959749d68870848d32db368c406685a58229df532a3beca231a8fb9e81",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-024-ink.webp",
+    "key": "fashion-store/assets/photos/p-024-ink.webp",
+    "bytes": 216400,
+    "sha256": "a66f6dfa4e0e461c4b2f11b6cdd985b0ab3d10acee272622d35ec53c3f439676",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-025-ink.webp",
+    "key": "fashion-store/assets/photos/p-025-ink.webp",
+    "bytes": 83338,
+    "sha256": "e3e0836774352e1b41a96008aa96592ed16bd953a479251f73114573616d3f99",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-024-sand.webp",
+    "key": "fashion-store/assets/photos/p-024-sand.webp",
+    "bytes": 204232,
+    "sha256": "0175a03135ca6c6ce5fdf6a5c25712db6d55fe19df6fe397e0889bb3ed9ea2b6",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-024-olive.webp",
+    "key": "fashion-store/assets/photos/p-024-olive.webp",
+    "bytes": 279006,
+    "sha256": "8495777d74de47ee9ec0e60787fed2146cb13e7e3051793cb7a34fea1390671c",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-025-olive.webp",
+    "key": "fashion-store/assets/photos/p-025-olive.webp",
+    "bytes": 88204,
+    "sha256": "e819c945a7d76450531858e484b7ea6e361812c50b67924d6f4a9c40503a2db8",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-026-ink.webp",
+    "key": "fashion-store/assets/photos/p-026-ink.webp",
+    "bytes": 93672,
+    "sha256": "0aafae653b61a65eacb855f033d117aa7d04416a8cfdd3a6a35178f918d34814",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-025-sand.webp",
+    "key": "fashion-store/assets/photos/p-025-sand.webp",
+    "bytes": 116360,
+    "sha256": "9d72c5d9edc114de06333b31c200e251e6148c29f27b534f1f1ce47142b820cf",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-026-sand.webp",
+    "key": "fashion-store/assets/photos/p-026-sand.webp",
+    "bytes": 73170,
+    "sha256": "60c3366badb9a73265257dcd4b052c0e4352f2b13ba6a710904d2d7e4c569afe",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-026-olive.webp",
+    "key": "fashion-store/assets/photos/p-026-olive.webp",
+    "bytes": 90490,
+    "sha256": "fdc10771114fdbbc2d90f5900dfe9c6175ab9fd2750534a4fec766b641faad21",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-027-ink.webp",
+    "key": "fashion-store/assets/photos/p-027-ink.webp",
+    "bytes": 70406,
+    "sha256": "28a1b303acb591a54c9ea340d7ee7956b448c3774c7c13e49ac20973be572186",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-027-olive.webp",
+    "key": "fashion-store/assets/photos/p-027-olive.webp",
+    "bytes": 75554,
+    "sha256": "5dc1c0255e2960778e04a56750d7acd18e376d888f962b5635e8cc7188b7b93c",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-027-sand.webp",
+    "key": "fashion-store/assets/photos/p-027-sand.webp",
+    "bytes": 83066,
+    "sha256": "8c93fb41308346614afff4f590c17d81b976a17b731851a941e709b8412cfc5b",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-028-olive.webp",
+    "key": "fashion-store/assets/photos/p-028-olive.webp",
+    "bytes": 80340,
+    "sha256": "b774c4d9342dae12af1e441c6c374b56f3b1e1a4d919a60bf38d22f4c01384a4",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-028-ink.webp",
+    "key": "fashion-store/assets/photos/p-028-ink.webp",
+    "bytes": 64180,
+    "sha256": "353d382145f953ddd9b663620768685091d4074b305c5f30b525efdada16bd1b",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-028-sand.webp",
+    "key": "fashion-store/assets/photos/p-028-sand.webp",
+    "bytes": 68600,
+    "sha256": "292c235a29ba9f6b82a801ec4a1b217cdca24dd99f3b0357d6ca82d93d795a83",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-029-ink.webp",
+    "key": "fashion-store/assets/photos/p-029-ink.webp",
+    "bytes": 160312,
+    "sha256": "410cb3a5565e022e6af8a14f3b6c7df5f82a52f1a9bdb806d5979c662985f540",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-029-olive.webp",
+    "key": "fashion-store/assets/photos/p-029-olive.webp",
+    "bytes": 111410,
+    "sha256": "a9f7f87bd3d0ac0d0a0752b7ffe6b8ae7aed7e1764668705aade39167f14170d",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-029-sand.webp",
+    "key": "fashion-store/assets/photos/p-029-sand.webp",
+    "bytes": 111878,
+    "sha256": "e13835fefa01b8738017b484565ab48383a0b14b0e6d57524f5066296463a707",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-030-ink.webp",
+    "key": "fashion-store/assets/photos/p-030-ink.webp",
+    "bytes": 60498,
+    "sha256": "2ce1723ab42820e18cdec05a73828ba7408b74d3956d1f89d2ed588dbe0ef9a7",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-030-olive.webp",
+    "key": "fashion-store/assets/photos/p-030-olive.webp",
+    "bytes": 72160,
+    "sha256": "2d56a5b8b78561fd3ef267a03b268d243a178408cb50372a574152eb19eee681",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-031-ink.webp",
+    "key": "fashion-store/assets/photos/p-031-ink.webp",
+    "bytes": 185670,
+    "sha256": "5c2125bb20e46ba940ed4b4594f4d0d00eeb26d0d79741251761fa8feead63b0",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-031-olive.webp",
+    "key": "fashion-store/assets/photos/p-031-olive.webp",
+    "bytes": 181378,
+    "sha256": "986ba5cd2210bb49d6e1af41a1edb5342a45932908b3b3a49656dfa11bf38280",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-031-sand.webp",
+    "key": "fashion-store/assets/photos/p-031-sand.webp",
+    "bytes": 163616,
+    "sha256": "095c56c6eb438260423a2ed9833e3f8f8729f16ede0b97c529402bdf71da0269",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-030-sand.webp",
+    "key": "fashion-store/assets/photos/p-030-sand.webp",
+    "bytes": 76688,
+    "sha256": "e3b3d790b0a249cd6b5c6765942f9cc339f2e84e8fb313e1039ef4196dd3a356",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-032-ink.webp",
+    "key": "fashion-store/assets/photos/p-032-ink.webp",
+    "bytes": 110476,
+    "sha256": "11dd15020d3e4734f9343fb168467849f2a5e20e4296138874ece0e3d65f735a",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-033-ink.webp",
+    "key": "fashion-store/assets/photos/p-033-ink.webp",
+    "bytes": 62020,
+    "sha256": "c2ab174e455a404b7db5917a41b5e5498ca5e5c5fcad3f5c3aa125498971b611",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-033-olive.webp",
+    "key": "fashion-store/assets/photos/p-033-olive.webp",
+    "bytes": 53426,
+    "sha256": "1cc11a3af3f87af0c000ac8f5dd82bbac48ecd7072a0f341f4d6c4c4c92fcd3e",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-032-olive.webp",
+    "key": "fashion-store/assets/photos/p-032-olive.webp",
+    "bytes": 106250,
+    "sha256": "d5a8288582c3f208b26369d72ac09f873e842510c7c7b8c3d3cd2c6e62357102",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-032-sand.webp",
+    "key": "fashion-store/assets/photos/p-032-sand.webp",
+    "bytes": 115736,
+    "sha256": "d597d5e078947f0fbfc7c1f32011949e5a830ce3220d3c5e73b3bc0ffe671459",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-033-sand.webp",
+    "key": "fashion-store/assets/photos/p-033-sand.webp",
+    "bytes": 53242,
+    "sha256": "6d45cfa4d3c7c46ed963edc13f25ef4dcc671a5e5d37d6af954d8ffbcb7812b3",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-034-ink.webp",
+    "key": "fashion-store/assets/photos/p-034-ink.webp",
+    "bytes": 58562,
+    "sha256": "3bb46f091454953ed6530d8b3c004a61099c6dab0049897f71e8b34426d086d4",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-034-sand.webp",
+    "key": "fashion-store/assets/photos/p-034-sand.webp",
+    "bytes": 70646,
+    "sha256": "5e64fde0ce058105fd27c6a1c2ab7421c129a451daf8f576f675d9fa41d5607c",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-034-olive.webp",
+    "key": "fashion-store/assets/photos/p-034-olive.webp",
+    "bytes": 75932,
+    "sha256": "5984bbadf71f2df31ba05ec680f0270f7863ce5cf083018b3f8dbff881bf5005",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-035-ink.webp",
+    "key": "fashion-store/assets/photos/p-035-ink.webp",
+    "bytes": 94456,
+    "sha256": "9952a6b7b5cc678e169c0b19eab77f6fa68733cf6404b5132a94746bcf885c2a",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-035-olive.webp",
+    "key": "fashion-store/assets/photos/p-035-olive.webp",
+    "bytes": 137196,
+    "sha256": "698c13fd744033bbf4b9ad9396a251ae258677f8d769704a60d45b24e834b22f",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-036-ink.webp",
+    "key": "fashion-store/assets/photos/p-036-ink.webp",
+    "bytes": 57526,
+    "sha256": "23839b275fa731a86fa5c2b6a5a085fc131bd3d08107b3f3e476da0d0a46a3ac",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-035-sand.webp",
+    "key": "fashion-store/assets/photos/p-035-sand.webp",
+    "bytes": 104626,
+    "sha256": "7da81324b757f8a61be31a07695b3eb92de6e2979e1f17113d40d3412b3af5e5",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-036-sand.webp",
+    "key": "fashion-store/assets/photos/p-036-sand.webp",
+    "bytes": 48334,
+    "sha256": "8760392f7b9b4735d2b1eb757cf49df09e0e75b1ac03c59064d77d78167eeb14",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-036-olive.webp",
+    "key": "fashion-store/assets/photos/p-036-olive.webp",
+    "bytes": 60092,
+    "sha256": "be88977cf94ea7d94b81f2b5aea17a2789fd9a82e453470f8c980125b874e156",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-037-ink.webp",
+    "key": "fashion-store/assets/photos/p-037-ink.webp",
+    "bytes": 53744,
+    "sha256": "bdc6d1cf78f6a1765b51fc6bbb6c00be34084d0ef06a409314c13e1739f24061",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-037-olive.webp",
+    "key": "fashion-store/assets/photos/p-037-olive.webp",
+    "bytes": 48606,
+    "sha256": "69e6db47c8cbca1ebcb4a66592b1193777728e717012c65566cf11b149016b8b",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-037-sand.webp",
+    "key": "fashion-store/assets/photos/p-037-sand.webp",
+    "bytes": 48348,
+    "sha256": "1d507cd55978aba4291109954880e7febe16e6c3793910652ecd19e60a32ba45",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-038-sand.webp",
+    "key": "fashion-store/assets/photos/p-038-sand.webp",
+    "bytes": 84534,
+    "sha256": "c5aebc6a4892488c4c6b2dcdc4a7da71fe42843024d9414281adf6b90e6230d3",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-038-olive.webp",
+    "key": "fashion-store/assets/photos/p-038-olive.webp",
+    "bytes": 83566,
+    "sha256": "d6da3ebbb8dd71b865cd36957088824ff31b47c65a2e5bed75d57dacbb0a0c89",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-038-ink.webp",
+    "key": "fashion-store/assets/photos/p-038-ink.webp",
+    "bytes": 56696,
+    "sha256": "e868bc12f91932bac63fb7792c73d78ac7ed618e4236867798b5cd56dc3ef57b",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-039-ink.webp",
+    "key": "fashion-store/assets/photos/p-039-ink.webp",
+    "bytes": 134394,
+    "sha256": "67b34db898e70493930cdce9808892b77726f7c8c5f0ddb74f4425f79632b785",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-039-olive.webp",
+    "key": "fashion-store/assets/photos/p-039-olive.webp",
+    "bytes": 155422,
+    "sha256": "a2a1de76df5724d26ccabe77e3a179ce6efb2ba7e708041ee313832325e89f7e",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-040-olive.webp",
+    "key": "fashion-store/assets/photos/p-040-olive.webp",
+    "bytes": 55780,
+    "sha256": "7b500e7a6a0ba016e30f81d76cbb33957d6cbf5260e732e176958d2201b7fc93",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-039-sand.webp",
+    "key": "fashion-store/assets/photos/p-039-sand.webp",
+    "bytes": 135004,
+    "sha256": "202f78bf53ef17800910100bcf3317c7e0255fd321f39692af7b9afdc4c48ab9",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-040-ink.webp",
+    "key": "fashion-store/assets/photos/p-040-ink.webp",
+    "bytes": 58482,
+    "sha256": "c66cc02f5e08419f29bc31441c177563e453f580c2ea81bcf3efe0cd809fc4cd",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-040-sand.webp",
+    "key": "fashion-store/assets/photos/p-040-sand.webp",
+    "bytes": 60498,
+    "sha256": "7ff09e6e91fad648708c295a75f4a7cc9df41381adeaed58d7326633572a0ca9",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-042-ink.webp",
+    "key": "fashion-store/assets/photos/p-042-ink.webp",
+    "bytes": 147400,
+    "sha256": "ac6b48ab16ef98e85d8c0dcc43cbe817a8c3c9c9907c986b97edac3033ce3a5f",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-041-ink.webp",
+    "key": "fashion-store/assets/photos/p-041-ink.webp",
+    "bytes": 216636,
+    "sha256": "ee6c0e8b29d4f19821d9064d9e1e7be1973c4284e5fef890d1ecd95fc57ca356",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-043-ink.webp",
+    "key": "fashion-store/assets/photos/p-043-ink.webp",
+    "bytes": 157414,
+    "sha256": "ea10458b206de5c03085177637ff446dda1f1161696292f03b293a80e450c523",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-044-ink.webp",
+    "key": "fashion-store/assets/photos/p-044-ink.webp",
+    "bytes": 42322,
+    "sha256": "70c31539f58b0f76342e86e4fe9e1c4bedd697738ec44e8d307f505bad78cf2d",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-046-ink.webp",
+    "key": "fashion-store/assets/photos/p-046-ink.webp",
+    "bytes": 96562,
+    "sha256": "521211299ed7c936479c812ab1e36179e269620a0b9d64437efdd995bdef3df7",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-047-ink.webp",
+    "key": "fashion-store/assets/photos/p-047-ink.webp",
+    "bytes": 158686,
+    "sha256": "aa4da1eea2283afcfd6c0ecd378323a73e34b9694970c5fdeb2706ac1341d02c",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-045-ink.webp",
+    "key": "fashion-store/assets/photos/p-045-ink.webp",
+    "bytes": 266498,
+    "sha256": "c5826798515bb86fc34024bc4d6aa4fcac24bd469093ac830ba17fb30b34f960",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/photos/p-048-ink.webp",
+    "key": "fashion-store/assets/photos/p-048-ink.webp",
+    "bytes": 179758,
+    "sha256": "a78c1dbb513b1571215f17e30171d4b10886011c8c60f7b902ffa732eb6a4884",
+    "width": 1122,
+    "height": 1402
+  },
+  {
+    "local": "/assets/shirts-0.svg",
+    "key": "fashion-store/assets/shirts-0.svg",
+    "bytes": 1234,
+    "sha256": "1fb6a56c4849b814f504d955373a0acddce18b67f248f96aef50813e3d326971"
+  },
+  {
+    "local": "/assets/shirts-1.svg",
+    "key": "fashion-store/assets/shirts-1.svg",
+    "bytes": 1234,
+    "sha256": "a2d053e0f3a53570bd4c12660e7f135efd52bae8491af1aa92db79d8391014bd"
+  },
+  {
+    "local": "/assets/shirts-2.svg",
+    "key": "fashion-store/assets/shirts-2.svg",
+    "bytes": 1234,
+    "sha256": "ddf184c80b373f5450e4b8ff1dd5aa6e5f8be52e90de230597413700d307f99c"
+  },
+  {
+    "local": "/assets/trousers-0.svg",
+    "key": "fashion-store/assets/trousers-0.svg",
+    "bytes": 1198,
+    "sha256": "528c854789bfd7d4fc36982a6fe66f8e35a83e1c5c805155d6946986eed99abb"
+  },
+  {
+    "local": "/assets/trousers-2.svg",
+    "key": "fashion-store/assets/trousers-2.svg",
+    "bytes": 1198,
+    "sha256": "aa9f0aadb6d8946f51979f69f92321ad43dd3f5515a0be6a25e57ec9b781e019"
+  },
+  {
+    "local": "/assets/trousers-1.svg",
+    "key": "fashion-store/assets/trousers-1.svg",
+    "bytes": 1198,
+    "sha256": "01ece8453b06ab4b7f659ae21cb8b1095509e6bfe94a32cda610deb80ac19f84"
+  },
+  {
+    "local": "/assets/tshirts-0.svg",
+    "key": "fashion-store/assets/tshirts-0.svg",
+    "bytes": 1259,
+    "sha256": "d73d300291018056ae92157f2736f14362dfcd3fca564f6e7d4ff41dc042ffad"
+  },
+  {
+    "local": "/favicon.ico",
+    "key": "fashion-store/favicon.ico",
+    "bytes": 1566,
+    "sha256": "5ed61c8cf6f556110eaf2cef69d32ae2314bb7391fa80b5d64f630f975ce273e"
+  },
+  {
+    "local": "/favicon-32x32.png",
+    "key": "fashion-store/favicon-32x32.png",
+    "bytes": 483,
+    "sha256": "2df3baca185374dabb2e3d56bcf3c22666011a3c44d84f67efd03cb44c27cd59"
+  },
+  {
+    "local": "/assets/tshirts-1.svg",
+    "key": "fashion-store/assets/tshirts-1.svg",
+    "bytes": 1259,
+    "sha256": "f5fd5c56256f00651421654d91ec670e1383cf165e471f31fb0cd7a18f1140b0"
+  },
+  {
+    "local": "/assets/tshirts-2.svg",
+    "key": "fashion-store/assets/tshirts-2.svg",
+    "bytes": 1259,
+    "sha256": "fa853ad88e1aa5a4578c2b40db170260173ce1c412eccc8cdb1685b85afce628"
+  },
+  {
+    "local": "/favicon.svg",
+    "key": "fashion-store/favicon.svg",
+    "bytes": 247,
+    "sha256": "ac7d7efd7c068a104b13584a5788439f0d6e7bb4daae84a21c1c50accac96d97"
+  }
+]

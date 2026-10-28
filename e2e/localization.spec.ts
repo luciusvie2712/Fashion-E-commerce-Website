@@ -1,5 +1,10 @@
 import { test, expect } from '@playwright/test';
 import { routeInventory } from '../src/app/route-inventory';
+import { loadEnv } from 'vite';
+const imageOrigin = loadEnv('production', process.cwd(), 'R2_').R2_PUBLIC_BASE_URL?.replace(
+  /\/+$/,
+  '',
+);
 const locales = ['vi', 'en', 'ko', 'zh-CN', 'ja'];
 const routes = [
   '/',
@@ -44,7 +49,8 @@ for (const locale of locales)
     page.on('pageerror', (e) => errors.push(e.message));
     const external: string[] = [];
     page.on('request', (r) => {
-      if (!r.url().startsWith(baseURL!)) external.push(r.url());
+      if (!r.url().startsWith(baseURL!) && !(imageOrigin && r.url().startsWith(`${imageOrigin}/`)))
+        external.push(r.url());
     });
     await page.goto('/');
     await page.locator('.header select').selectOption(locale);

@@ -8,20 +8,10 @@ import { useOwner } from '../features/auth/store';
 import { useWishlist } from '../features/wishlist/store';
 import { displayPrice, categories, colors, unitPrice, variantImage } from '../data/catalog';
 import { productCopy, quickViewCopy } from '../features/product/content';
-import { useState, type ImgHTMLAttributes } from 'react';
+import { useState } from 'react';
+import { LocalImage } from './LocalImage';
+export { LocalImage } from './LocalImage';
 import { Modal, Button } from './ui';
-export function LocalImage({ alt, ...props }: ImgHTMLAttributes<HTMLImageElement>) {
-  const [failed, setFailed] = useState(false);
-  return failed ? (
-    <svg className={props.className} role="img" aria-label={alt} viewBox="0 0 400 500">
-      <title>{alt}</title>
-      <path fill="#e4e2d6" d="M0 0h400v500H0z" />
-      <path fill="#7d8873" d="M100 140l60-40q40 30 80 0l60 40-25 70-30-20v160h-90V190l-30 20z" />
-    </svg>
-  ) : (
-    <img alt={alt} {...props} onError={() => setFailed(true)} />
-  );
-}
 export function DemoNotice() {
   const { t } = useLocale();
   return <p className="demo-notice">DEMO · {t('demo')}</p>;

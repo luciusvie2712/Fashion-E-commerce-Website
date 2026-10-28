@@ -2,7 +2,7 @@
 
 **Ứng dụng thương mại điện tử thời trang đa ngôn ngữ, tập trung vào trải nghiệm mua sắm trên web và thiết bị di động.**
 
-FLUIVIX là ứng dụng Single Page Application (SPA) dành cho khách hàng, bao phủ hành trình từ khám phá bộ sưu tập, lựa chọn sản phẩm đến đặt hàng, theo dõi đơn và quản lý tài khoản. Giao diện theo phong cách editorial, sử dụng hình ảnh cục bộ, bố cục responsive và các tương tác phù hợp với từng kích thước màn hình.
+FLUIVIX là ứng dụng Single Page Application (SPA) dành cho khách hàng, bao phủ hành trình từ khám phá bộ sưu tập, lựa chọn sản phẩm đến đặt hàng, theo dõi đơn và quản lý tài khoản. Giao diện theo phong cách editorial, sử dụng hình ảnh trên R2, bố cục responsive và các tương tác phù hợp với từng kích thước màn hình.
 
 > **Phạm vi hiện tại:** phiên bản trình diễn frontend với dữ liệu mẫu và trạng thái lưu trong trình duyệt. Đơn hàng, tài khoản, thanh toán và vận chuyển đều được mô phỏng; ứng dụng không tiếp nhận giao dịch thương mại thực tế.
 
@@ -76,7 +76,24 @@ npm run dev
 
 Mở **http://127.0.0.1:5173**. Nếu cổng đang được sử dụng, xem địa chỉ thực tế trong terminal.
 
-Ứng dụng hiện không yêu cầu file `.env`, API key, cơ sở dữ liệu hoặc dịch vụ backend. Trên Windows PowerShell, có thể dùng `npm.cmd` và `npx.cmd` nếu execution policy chặn các shim `.ps1`.
+Ứng dụng yêu cầu `R2_PUBLIC_BASE_URL` và `R2_KEY_PREFIX` trong `.env` để hiển thị ảnh đã chuyển lên R2. Trên Windows PowerShell, có thể dùng `npm.cmd` và `npx.cmd` nếu execution policy chặn các shim `.ps1`.
+
+### Ảnh trên Cloudflare R2
+
+Điền các biến trong `.env` theo `.env.example`, rồi chạy:
+
+```bash
+npm run assets:upload:r2 -- --dry-run
+npm run assets:upload:r2
+npm run build
+npm run preview
+```
+
+158 ảnh hiện có đã được upload và xóa khỏi `public` sau khi đối chiếu hash. Manifest lưu tại `src/data/image-manifest.json`; prompt và tài liệu nguồn ở `resources/`, không đưa vào build. Khi có ảnh mới, đặt vào `public` và chạy lệnh upload; công cụ giữ cấu trúc đường dẫn, bỏ qua hash/kích thước trùng và không xóa object trên R2. Báo cáo nằm ở `.tmp/r2-upload-report.json`. Xóa ảnh mới khỏi `public` sau khi xác minh upload nếu muốn giữ bản build không chứa ảnh.
+
+Vite đọc `R2_PUBLIC_BASE_URL` và `R2_KEY_PREFIX` lúc dev/build. Ví dụ public origin `https://images.example.com` và prefix `fashion-store` tạo URL `https://images.example.com/fashion-store/assets/photos/p-001-ink.webp`. Không thêm bucket hoặc prefix vào `R2_PUBLIC_BASE_URL`. Đổi biến cần khởi động lại dev server hoặc build lại. Thiếu URL thì dev/build báo lỗi; ảnh R2 lỗi sẽ hiển thị SVG dự phòng ngay trong component, không gọi ảnh local. Lịch sử đơn hàng giữ nguyên snapshot đường dẫn; component xử lý URL lúc hiển thị.
+
+Chỉ URL công khai được đưa vào frontend. **Không đặt tiền tố `VITE_` cho credentials.** Khóa upload giữ trên máy chạy công cụ upload. Favicon cũng dùng R2; font và giấy phép font vẫn local. Bộ kiểm thử R2 trên dev: `npx playwright test e2e/r2-assets.spec.ts`. Kiểm thử bản build dưới prefix: đặt `$env:FLUIVIX_PREVIEW='1'`, rồi chạy `npx playwright test e2e/preview-output.spec.ts`.
 
 ### Trải nghiệm tài khoản demo
 
@@ -86,17 +103,17 @@ Có thể đặt hàng trực tiếp với tư cách khách. Chỉ sử dụng t
 
 ## Các lệnh phát triển
 
-| Lệnh                 | Mô tả                                                       |
-| -------------------- | ----------------------------------------------------------- |
-| `npm run dev`        | Khởi chạy Vite dev server tại `127.0.0.1`                   |
-| `npm run build`      | Kiểm tra TypeScript và tạo bản build trong `dist/`          |
-| `npm run preview`    | Phục vụ bản build cục bộ, mặc định tại `127.0.0.1:4173`     |
-| `npm run typecheck`  | Kiểm tra kiểu TypeScript, không xuất file                   |
-| `npm run lint`       | Chạy ESLint cho `src/` và `e2e/`                            |
-| `npm test`           | Chạy unit test và component test một lần                    |
-| `npm run test:watch` | Chạy Vitest ở chế độ theo dõi thay đổi                      |
-| `npm run test:e2e`   | Chạy Playwright với dev server                              |
-| `npm run check`      | Chạy lần lượt typecheck, lint, unit/component test và build |
+| Lệnh                 | Mô tả                                                                            |
+| -------------------- | -------------------------------------------------------------------------------- |
+| `npm run dev`        | Khởi chạy Vite dev server tại `127.0.0.1`                                        |
+| `npm run build`      | Kiểm tra TypeScript và xuất thẳng sang thư mục fashion-store của fluivix-preview |
+| `npm run preview`    | Phục vụ bản build cục bộ, mặc định tại `127.0.0.1:4173`                          |
+| `npm run typecheck`  | Kiểm tra kiểu TypeScript, không xuất file                                        |
+| `npm run lint`       | Chạy ESLint cho `src/` và `e2e/`                                                 |
+| `npm test`           | Chạy unit test và component test một lần                                         |
+| `npm run test:watch` | Chạy Vitest ở chế độ theo dõi thay đổi                                           |
+| `npm run test:e2e`   | Chạy Playwright với dev server                                                   |
+| `npm run check`      | Chạy lần lượt typecheck, lint, unit/component test và build                      |
 
 `npm run check` không bao gồm E2E. Định dạng mã có thể được kiểm tra riêng bằng `npx prettier --check <đường-dẫn-file>`.
 
@@ -128,14 +145,14 @@ Playwright tự khởi động máy chủ phát triển khi chưa có máy chủ
 # Windows PowerShell
 npm run build
 $env:FLUIVIX_PREVIEW = '1'
-npm run test:e2e
+npx playwright test e2e/preview-output.spec.ts
 Remove-Item Env:FLUIVIX_PREVIEW
 ```
 
 ```bash
 # macOS / Linux
 npm run build
-FLUIVIX_PREVIEW=1 npm run test:e2e
+FLUIVIX_PREVIEW=1 npx playwright test e2e/preview-output.spec.ts
 ```
 
 Chế độ này dùng `http://127.0.0.1:4173`. Khi kiểm tra một bản build cụ thể, hãy dừng máy chủ cũ đang chiếm cổng để tránh tái sử dụng nhầm phiên bản. Trace được giữ lại khi bài kiểm thử thất bại; kết quả nằm trong `test-results/`.
@@ -146,9 +163,9 @@ Kết quả kiểm thử phụ thuộc vào phiên bản mã nguồn và môi tr
 
 ```text
 public/
-  assets/                 # Ảnh sản phẩm, chiến dịch và ảnh dự phòng
   fonts/                  # Font cục bộ và giấy phép
   _redirects              # Quy tắc fallback SPA cho host tương thích
+resources/                # Prompt ảnh và tài liệu nguồn; không đưa vào build
 src/
   app/                    # Router, danh sách route và metadata
   components/
@@ -231,38 +248,39 @@ npm run build
 npm run preview
 ```
 
-Thư mục `dist/` chứa các file tĩnh để đưa lên dịch vụ static hosting. `vite preview` phục vụ kiểm tra cục bộ, không phải máy chủ production.
+`npm run build` ghi trực tiếp `index.html`, `assets/`, `fonts/` và `_redirects` vào **`D:\PersonalProjects\Fluivix\fluivix-preview\public\template\fashion-store`**, không tạo `dist`. Cấu hình dùng đường dẫn tương đối `../../fluivix-preview/public/template/fashion-store` từ repository này. Đây là thư mục dành riêng cho output sinh tự động; Vite dọn nội dung cũ trong đúng thư mục đó trước mỗi build, không dọn thư mục cha hoặc template khác.
+
+Mở **http://127.0.0.1:4173/template/fashion-store/** sau `npm run preview`. Vite `base`, React Router `basename`, font và liên kết điều hướng đều hỗ trợ prefix này. Dev server vẫn chạy tại `/` trên cổng 5173.
+
+Router bỏ dấu `/` cuối khỏi `basename`, nên cả `/template/fashion-store` và `/template/fashion-store/` đều render được cùng một trang. Vite vẫn giữ dấu `/` cuối trong `base` để tạo URL tài nguyên đúng. Kiểm thử hai dạng URL: `FLUIVIX_PREVIEW=1 npx playwright test e2e/trailing-slash.spec.ts` (PowerShell: đặt biến môi trường trước lệnh).
 
 Yêu cầu cấu hình hosting:
 
-1. Phục vụ nội dung của `dist/` tại gốc tên miền theo cấu hình hiện tại.
-2. Chuyển các đường dẫn điều hướng SPA về `index.html` để truy cập trực tiếp và tải lại các trang như `/product/:slug` hoạt động.
+1. Phục vụ thư mục `public` của dự án `fluivix-preview` làm web root.
+2. Rewrite `/template/fashion-store/:path*` về `/template/fashion-store/index.html` để truy cập trực tiếp và tải lại trang con hoạt động.
 3. Phục vụ đúng các file tĩnh trong `assets/` và `fonts/`.
 4. Sử dụng HTTPS khi công khai ứng dụng.
 
-File `public/_redirects` cung cấp fallback cho nền tảng tương thích; các host khác cần cấu hình tương đương. Nếu triển khai dưới đường dẫn con, cần điều chỉnh đồng thời Vite `base`, router và các đường dẫn tài nguyên tuyệt đối trước khi build.
+File `public/_redirects` cung cấp fallback tương ứng cho nền tảng tương thích; các host khác cần cấu hình tương đương.
 
 ### Vercel
 
-Thiết lập dự án với các giá trị sau:
+Deploy từ dự án **fluivix-preview** sau khi đã chạy build tại repository này:
 
-| Thiết lập             | Giá trị                              |
-| --------------------- | ------------------------------------ |
-| Framework Preset      | Vite                                 |
-| Root Directory        | Thư mục gốc repository               |
-| Install Command       | `npm ci`                             |
-| Build Command         | `npm run build`                      |
-| Output Directory      | `dist`                               |
-| Node.js               | `24.x`                               |
-| Environment Variables | Không bắt buộc cho bản demo hiện tại |
+| Thiết lập        | Giá trị                       |
+| ---------------- | ----------------------------- |
+| Framework Preset | Other / static                |
+| Root Directory   | fluivix-preview               |
+| Build Command    | Không cần; dùng output đã tạo |
+| Output Directory | `public`                      |
 
-[vercel.json](vercel.json) cấu hình rewrite về `index.html` để React Router xử lý truy cập trực tiếp và refresh. File này cũng thiết lập `X-Content-Type-Options`, `X-Frame-Options` và `Referrer-Policy`; `public/_redirects` không thay thế được cấu hình Vercel. Quy tắc rewrite theo [hướng dẫn Vite SPA của Vercel](https://vercel.com/docs/frameworks/frontend/vite#using-vite-to-make-spas).
+`fluivix-preview/vercel.json` chứa rewrite riêng cho đường dẫn `fashion-store`, bên cạnh quy tắc template đã có. Cấu hình `vercel.json` tại repository frontend này thuộc cách deploy gốc trước đây, không phải cấu hình deploy preview hiện tại. Chưa thực hiện deploy.
 
 Metadata tiêu đề, mô tả và Open Graph đã có trong `index.html` và `src/app/metadata.ts`. Đây là SPA với metadata cập nhật phía trình duyệt; không có SSR hoặc prerender riêng cho từng sản phẩm. Chưa cấu hình canonical URL hoặc sitemap theo domain khi chưa có địa chỉ triển khai chính thức. Không áp dụng cache dài hạn tùy chỉnh cho HTML hoặc ảnh có tên cố định để tránh nội dung cũ sau cập nhật.
 
 ### CI trên GitHub
 
-[Workflow CI](.github/workflows/ci.yml) chạy khi push hoặc mở pull request vào `main`: cài dependencies bằng `npm ci`, sau đó chạy `npm run check` trên Ubuntu và Node.js 24. Workflow chỉ có quyền đọc repository và không tự triển khai website. Playwright E2E được chạy riêng theo hướng dẫn kiểm thử.
+[Workflow CI](.github/workflows/ci.yml) chạy khi push hoặc mở pull request vào `main`: cài dependencies bằng `npm ci`, sau đó chạy `npm run check` trên Ubuntu và Node.js 24. Cần khai báo repository variable `R2_PUBLIC_BASE_URL`; `R2_KEY_PREFIX` mặc định là `fashion-store`. CI không cần khóa upload, không tự triển khai website. Playwright E2E được chạy riêng theo hướng dẫn kiểm thử.
 
 ### Xác minh sau triển khai
 
@@ -305,7 +323,7 @@ Kiểm tra thêm Network/Console trong DevTools, chuyển ngôn ngữ, hình ả
 
 Thông tin nguồn ảnh và font được ghi tại:
 
-- [Tài nguyên hình ảnh](public/assets/photos/README.md): ảnh minh họa cho sản phẩm và chiến dịch, không đại diện cho hàng hóa thực tế.
-- [Thông tin font](public/fonts/README.md) và [SIL Open Font License của Gelasio](public/fonts/OFL-Gelasio.txt).
+- [Tài nguyên hình ảnh](resources/photos/README.md): ảnh minh họa cho sản phẩm và chiến dịch, không đại diện cho hàng hóa thực tế.
+- [Thông tin font](resources/fonts/README.md) và [SIL Open Font License của Gelasio](public/fonts/OFL-Gelasio.txt).
 
 Repository hiện chưa có giấy phép cấp dự án. Không mặc định mã nguồn được cấp phép theo MIT hoặc một giấy phép mã nguồn mở khác; cần xác nhận quyền sử dụng và phân phối với chủ sở hữu. Các thư viện và tài nguyên bên thứ ba tuân theo giấy phép riêng của chúng.

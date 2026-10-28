@@ -1,9 +1,17 @@
 import { test, expect } from '@playwright/test';
+import { loadEnv } from 'vite';
 
-test('photographic product variants and section images load locally', async ({ page }) => {
+const env = loadEnv('production', process.cwd(), 'R2_');
+const base = (env.R2_PUBLIC_BASE_URL || '').replace(/\/+$/, '');
+const prefix = (env.R2_KEY_PREFIX || '').replace(/^\/+|\/+$/g, '');
+const imageBase = base ? `${base}${prefix ? `/${prefix}` : ''}` : '';
+
+test('photographic product variants and section images load from configured storage', async ({
+  page,
+}) => {
   await page.goto('/');
   const hero = page.locator('.hero-media>img');
-  await expect(hero).toHaveAttribute('src', '/assets/photos/campaign-hero.webp');
+  await expect(hero).toHaveAttribute('src', `${imageBase}/assets/photos/campaign-hero.webp`);
   await expect(hero).toHaveJSProperty('complete', true);
   await page.goto('/product/fluivix-tshirts-1');
   await expect(page.locator('main h1')).toBeVisible();
@@ -16,7 +24,7 @@ test('photographic product variants and section images load locally', async ({ p
     await page.getByRole('button', { name: label, exact: true }).click();
     await expect(page.locator('.gallery-main img')).toHaveAttribute(
       'src',
-      `/assets/photos/p-001-${color}.webp`,
+      `${imageBase}/assets/photos/p-001-${color}.webp`,
     );
     await page.locator('.gallery-main img').evaluate((img: HTMLImageElement) => img.decode());
   }
@@ -33,7 +41,9 @@ test('photographic product variants and section images load locally', async ({ p
       .evaluateAll((nodes) => nodes.map((img) => img.getAttribute('src')));
     expect(paths.length).toBeGreaterThan(0);
     expect(
-      paths.every((path) => path?.startsWith('/assets/photos/') && path.endsWith('.webp')),
+      paths.every(
+        (path) => path?.startsWith(`${imageBase}/assets/photos/`) && path.endsWith('.webp'),
+      ),
     ).toBe(true);
   }
 });

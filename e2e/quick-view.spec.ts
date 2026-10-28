@@ -113,7 +113,9 @@ test('quick view updates color image, real stock, price and wishlist, resets and
     );
     await expect(dialog.locator('.quick-preview-photo img')).toHaveAttribute(
       'src',
-      variantImage(product, variants[0].id),
+      new RegExp(
+        `${variantImage(product, variants[0].id).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`,
+      ),
     );
     for (const variant of variants) {
       await expect(
@@ -155,8 +157,10 @@ test('quick view handles sold-out single-size products, short screens and image 
   const trigger = page.locator(
     `.product-card:has(a.product-name[href="/product/${product.slug}"]) .quick-view`,
   );
+  // Exercise short-screen modal/fallback behavior via keyboard; programmatic
+  // pointer scrolling can place this trigger beneath the sticky mobile toolbar.
   await trigger.focus();
-  await trigger.click();
+  await page.keyboard.press('Enter');
   const dialog = page.getByRole('dialog');
   await expect(dialog.locator('.quick-preview-stock')).toHaveText('Sold out · Ink');
   await expect(dialog.locator('.quick-preview-sizes li')).toHaveCount(1);

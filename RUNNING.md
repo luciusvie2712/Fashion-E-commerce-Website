@@ -13,6 +13,8 @@ npm run dev
 
 Open the URL printed by Vite (normally `http://127.0.0.1:5173`). On Windows with a restrictive PowerShell execution policy, use `npm.cmd` and `npx.cmd` for these commands.
 
+Set `R2_PUBLIC_BASE_URL` and `R2_KEY_PREFIX` in `.env` first. Existing images live only on R2; missing public URL is a configuration error. S3 upload credentials are not needed for dev/build.
+
 ```sh
 npm run check
 npx playwright install chromium
@@ -28,11 +30,11 @@ To repeat the production-build browser verification in PowerShell:
 ```powershell
 npm.cmd run build
 $env:FLUIVIX_PREVIEW = '1'
-npm.cmd run test:e2e
+npx.cmd playwright test e2e/preview-output.spec.ts
 Remove-Item Env:FLUIVIX_PREVIEW
 ```
 
-This starts Vite preview on port 4173. The default browser-test mode uses the development server on port 5173. The suite contains 46 unit/component tests and 55 production browser scenarios. Actual full-suite and focused-run results are recorded in `progress/BUILD-STATUS.md`. Tests include all 170 route × locale combinations, localized commerce, storage failures, six responsive widths, photography/typography, Vietnamese glyph/font consistency, scroll direction, keyboard access, interrupted Anime.js reveals, button hover/focus contrast, cart quantity controls and variant photography, voucher selection/application, centered order thumbnails and tracking layouts, account-entry controls and layouts, compact form viewport geometry, motion preferences and automated WCAG AA checks. Color-contrast audits wait for active transitions to finish. They do not replace a complete human accessibility or linguistic review.
+This starts Vite preview on port 4173 and verifies the output under `/template/fashion-store/`, including all 170 route × locale combinations and direct/reloaded entry. The existing general-purpose suite uses the development server at `/` on port 5173; run it without FLUIVIX_PREVIEW. There are 48 unit/component tests; actual browser results and review limits are recorded in `progress/BUILD-STATUS.md`. Automated tests do not replace complete human accessibility or linguistic review.
 
 ## Try the shopping flows
 
@@ -55,7 +57,7 @@ Browser state uses versioned `fluivix:v1:` keys and schema validation. If storag
 
 ## Architecture and assets
 
-Feature modules live in `src/features/`. Pure pricing/cart/order rules are separate from UI and are tested with deterministic data. The catalog contains 48 products, six categories and four collections. All current product and editorial imagery uses 134 original photorealistic images generated using the built-in ImageGen tool: 128 product/color photographs and six section photographs. Local WebP files and their prompts live in `public/assets/photos/` (about 16.7 MB total). Original SVG files remain for fallback and historical order snapshots. No external image service or font request is needed at runtime.
+Feature modules live in `src/features/`. Pure pricing/cart/order rules are separate from UI and are tested with deterministic data. The catalog contains 48 products, six categories and four collections. All 158 public images, including 135 original WebP photographs, were uploaded to R2 and removed locally after matching verified hashes. `src/data/image-manifest.json` retains their object keys, hashes, sizes and photograph dimensions. Prompts and source documentation are in `resources/`, excluded from the build. Historical image paths are mapped to R2 while rendering; failures show an inline accessible SVG placeholder. Fonts remain local.
 
 Translations are authored locally in `src/features/i18n/dictionaries.ts`, with localized catalog and policy fixtures in `src/data/`. Currency uses `Intl` presentation only. Product/variant IDs, snapshots and integer prices do not change with language.
 
@@ -63,9 +65,9 @@ Typography uses the system Georgia font with local serif/CJK fallbacks. Vietname
 
 ## Static hosting
 
-`npm run build` produces `dist/`; serve it as static files. Configure unknown non-asset paths to return `index.html` so nested SPA routes refresh correctly. `public/_redirects` provides a Netlify-compatible example. Missing assets should retain normal 404 behavior where the host supports more specific rules. No hosting account has been configured and no deployment was performed.
+`npm run build` writes `index.html`, JS/CSS, fonts/license and `_redirects` directly to `D:\PersonalProjects\Fluivix\fluivix-preview\public\template\fashion-store` (relative location: `../../fluivix-preview/public/template/fashion-store`). No `dist` is created. This dedicated output directory is cleared on each build; keep authored files elsewhere. Public-directory copying is disabled; only the explicit font/license/routing allowlist is emitted. Images and source metadata are never copied automatically.
 
-For a subdirectory host such as a GitHub Pages project path, configure Vite's `base` and the router basename together before deployment. The current verified configuration serves at `/`. Client-rendered metadata does not provide SSR/SSG indexing.
+Production serves at `/template/fashion-store/`; Vite base and React Router basename are configured together. Open `http://127.0.0.1:4173/template/fashion-store/` after `npm run preview`. `fluivix-preview/vercel.json` has a scoped SPA rewrite for nested fashion-store routes; `public/_redirects` is the equivalent for compatible hosts. No deployment was performed. Dev still serves at `/`. Client-rendered metadata does not provide SSR/SSG indexing.
 
 The storefront palette uses terracotta for prices, key shopping actions and section accents; deep teal for new-product tags; warm gold for bestseller tags; and neutral stone for sold-out tags. Labels remain translated in all five languages. Price calculations and stock rules are independent of these presentation colors.
 

@@ -31,4 +31,7 @@ jobs:
         run: npm ci
 
       - name: Validate and build
+        env:
+          R2_PUBLIC_BASE_URL: ${{ vars.R2_PUBLIC_BASE_URL }}
+          R2_KEY_PREFIX: ${{ vars.R2_KEY_PREFIX || 'fashion-store' }}
         run: npm run check

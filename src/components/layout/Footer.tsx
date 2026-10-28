@@ -121,7 +121,7 @@ export function Footer() {
               title={t('confirmDelete')}
               onConfirm={() => {
                 resetFluivixStorage();
-                window.location.assign('/');
+                window.location.assign(import.meta.env.BASE_URL);
               }}
               trigger={
                 <button className="site-footer-reset">

@@ -4,7 +4,8 @@ import { useLayoutEffect, useRef } from 'react';
 import { ArrowUpRight, SlidersHorizontal } from 'lucide-react';
 import { useLocale } from '../i18n';
 import { categories, collections, colors, products } from '../../data/catalog';
-import { ProductGrid, Empty } from '../../components/shared';
+import { ProductGrid, Empty, LocalImage } from '../../components/shared';
+import { imageUrl } from '../../lib/image-url';
 import { Button, Modal } from '../../components/ui';
 import { filterCatalog } from './selectors';
 import { Newsletter } from '../../components/layout/Shell';
@@ -33,8 +34,8 @@ export function Home() {
     <div className="home-page">
       <section className="hero" ref={heroRef}>
         <picture className="hero-media">
-          <source media="(min-width: 901px)" srcSet={homepageHero} />
-          <img
+          <source media="(min-width: 901px)" srcSet={imageUrl(homepageHero)} />
+          <LocalImage
             src={campaignHero}
             width="1600"
             height="1000"
@@ -59,7 +60,7 @@ export function Home() {
         <div className="category-grid" role="region" aria-label={t('category')} tabIndex={0}>
           {categories.map((c, i) => (
             <Link key={c.id} to={`/category/${c.id}`}>
-              <img
+              <LocalImage
                 src={categoryPhoto(c.id, i)}
                 alt={c.name[locale]}
                 loading="lazy"
@@ -82,7 +83,11 @@ export function Home() {
         <ProductGrid items={products.filter((_, i) => i % 8 === 0).slice(0, 4)} />
       </section>
       <section className="editorial">
-        <img src={collectionPhoto('studio')} alt={collections[3].name[locale]} loading="lazy" />
+        <LocalImage
+          src={collectionPhoto('studio')}
+          alt={collections[3].name[locale]}
+          loading="lazy"
+        />
         <div>
           <p className="eyebrow">FLUIVIX / STUDIO</p>
           <h2>{t('editorial')}</h2>
@@ -141,7 +146,7 @@ export function CollectionList() {
       <div className="collection-grid">
         {collections.map((c) => (
           <Link key={c.id} to={`/collections/${c.id}`}>
-            <img src={collectionPhoto(c.id)} alt={c.name[locale]} />
+            <LocalImage src={collectionPhoto(c.id)} alt={c.name[locale]} />
             <h2>{c.name[locale]} ↗</h2>
             <p>{c.description[locale]}</p>
           </Link>
